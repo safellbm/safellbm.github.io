@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亮剑晨光影院_沉浸式光影观影体验_私人影厅与观影空间</title>
+<meta name="description" content="亮剑晨光影院专注沉浸式观影体验，提供私人影厅、主题观影空间、会员权益与排片资讯，打造城市中的光影生活新方式。">
+<meta name="keywords" content="亮剑晨光影院,沉浸式观影,私人影厅,主题影厅,影院会员,观影空间">
+<meta name="author" content="亮剑晨光影院">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="亮剑晨光影院_沉浸式光影观影体验_私人影厅与观影空间">
+<meta property="og:description" content="亮剑晨光影院专注沉浸式观影体验，提供私人影厅、主题观影空间、会员权益与排片资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12172b;
+  --ink-2:#1c2440;
+  --brand:#2f6bff;
+  --brand-deep:#1b46c2;
+  --accent:#ffb547;
+  --muted:#6b7591;
+  --line:#e3e8f4;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,23,43,.08);
+  --shadow-lg:0 20px 50px rgba(18,23,43,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* ============ header ============ */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:72px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#7aa2ff 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(47,107,255,.35);
+}
+.logo span{color:var(--brand-deep)}
+.nav{display:flex;align-items:center;gap:.35rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus{background:#eaf0ff;color:var(--brand-deep)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:11px;
+  background:#fff;color:var(--ink);align-items:center;justify-content:center;font-size:1.2rem;
+}
+.header-cta{
+  padding:.6rem 1.15rem;border-radius:999px;border:0;
+  background:linear-gradient(120deg,var(--brand),var(--brand-deep));
+  color:#fff;font-weight:600;font-size:.92rem;
+  box-shadow:0 6px 18px rgba(47,107,255,.32);
+  transition:transform .18s,box-shadow .18s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(47,107,255,.4)}
+
+/* ============ hero ============ */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:radial-gradient(1200px 600px at 80% -10%,#3a5fd0 0%,transparent 60%),
+             linear-gradient(160deg,#0f1428 0%,#1a2444 55%,#22305c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.28;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:5rem 0 4.5rem}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;
+  background:rgba(255,181,71,.16);border:1px solid rgba(255,181,71,.5);
+  color:var(--accent);padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.2rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#c9d3ec;font-size:1.03rem;max-width:34em;margin:0 0 1.7rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#1a1204;box-shadow:0 8px 22px rgba(255,181,71,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,181,71,.42)}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.6rem;color:var(--accent);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:#a9b6d6}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:var(--radius);box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.14);
+}
+.hero-float{
+  position:absolute;left:-1.2rem;bottom:1.6rem;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.8rem 1rem;box-shadow:var(--shadow-lg);
+  display:flex;gap:.7rem;align-items:center;font-size:.85rem;
+}
+.hero-float b{display:block;font-size:.95rem}
+.hero-float .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+
+/* ============ sections ============ */
+section{padding:4.2rem 0}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.eyebrow{
+  color:var(--brand-deep);font-weight:700;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;display:inline-block;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.05rem);margin:.1rem 0 .7rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* about grid */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.6rem;align-items:center}
+.about-text h3{font-size:1.15rem;margin:1.4rem 0 .4rem}
+.about-text p{color:#43506e;margin:0 0 .9rem}
+.about-media{position:relative}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-media::before{
+  content:"";position:absolute;inset:auto -14px -14px auto;width:60%;height:60%;
+  border-radius:var(--radius);background:linear-gradient(135deg,#dbe6ff,#ffe7c2);z-index:-1;
+}
+.ticks{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.ticks li{position:relative;padding-left:1.7rem;color:#43506e;font-size:.95rem}
+.ticks li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.15rem;height:1.15rem;border-radius:50%;display:grid;place-items:center;
+  background:#e8eeff;color:var(--brand-deep);font-size:.7rem;font-weight:800;
+}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 6px 18px rgba(18,23,43,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c8d6ff}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:.1rem 0 .5rem;font-size:1.06rem;line-height:1.45}
+.card-body p{color:#57627e;font-size:.9rem;margin:0 0 .9rem;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.9rem}
+.tag{
+  font-size:.75rem;padding:.22rem .6rem;border-radius:999px;
+  background:#eef3ff;color:var(--brand-deep);border:1px solid #dbe5ff;
+}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-top:1px dashed var(--line);padding-top:.8rem}
+.meta{font-size:.8rem;color:var(--muted)}
+.actions{display:flex;gap:.4rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;
+  transition:.18s;
+}
+.act:hover{border-color:#b9c9ff;color:var(--brand-deep);background:#f4f7ff}
+.act.on{background:#ffeef0;border-color:#ffc5cc;color:#d32b45}
+.act.fav.on{background:#fff5e3;border-color:#ffd79a;color:#a86a00}
+.act[aria-pressed="true"]{font-weight:700}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;transition:.18s;
+}
+.chip:hover{border-color:#b9c9ff;color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,107,255,.28)}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem}
+.search-box input{border:0;outline:none;background:transparent;font-size:.9rem;width:12rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem}
+.empty.show{display:block}
+
+/* experience strip */
+.exp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.exp{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;transition:.22s;position:relative;overflow:hidden;
+}
+.exp::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:3px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));transform:scaleX(0);transform-origin:left;transition:.3s;
+}
+.exp:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.exp:hover::after{transform:scaleX(1)}
+.exp .num{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:1px}
+.exp h3{font-size:1.02rem;margin:.5rem 0 .5rem}
+.exp p{font-size:.88rem;color:#57627e;margin:0}
+
+/* news list */
+.news-list{display:grid;gap:1rem}
+.news{
+  display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  transition:.2s;
+}
+.news:hover{border-color:#c8d6ff;box-shadow:var(--shadow)}
+.news-date{
+  text-align:center;background:#f2f6ff;border-radius:12px;padding:.55rem .8rem;min-width:64px;
+}
+.news-date b{display:block;font-size:1.25rem;line-height:1.1;color:var(--brand-deep)}
+.news-date span{font-size:.74rem;color:var(--muted)}
+.news h3{margin:0 0 .35rem;font-size:1.02rem}
+.news p{margin:0;color:#57627e;font-size:.9rem}
+.news .more{
+  display:inline-block;margin-top:.6rem;font-size:.84rem;color:var(--brand-deep);font-weight:600;
+  border-bottom:1px solid #c2d1ff;
+}
+.detail{display:none;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);color:#4b5877;font-size:.9rem}
+.detail.open{display:block}
+
+/* faq */
+.faq{display:grid;gap:.85rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f6f9ff}
+.faq-q .ic{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#eaf0ff;color:var(--brand-deep);display:grid;place-items:center;font-size:.8rem;transition:.25s}
+.faq-item.open .ic{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:#57627e;font-size:.92rem;border-top:1px solid var(--line);padding-top:.9rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#141b33,#22305c 60%,#2a3f7d);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.3fr .7fr;
+  gap:1.6rem;align-items:center;box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,181,71,.55),transparent 70%);
+}
+.cta-band h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:.2rem 0 .6rem;position:relative}
+.cta-band p{color:#c6d1ee;margin:0;font-size:.95rem;position:relative}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;position:relative}
+.cta-form input{
+  flex:1;min-width:180px;padding:.78rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;outline:none;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#a9b6d6}
+.cta-form button{
+  padding:.78rem 1.4rem;border-radius:12px;border:0;background:var(--accent);color:#1a1204;font-weight:700;
+}
+.form-msg{font-size:.85rem;color:var(--accent);min-height:1.2em;margin-top:.5rem;display:block;width:100%}
+
+/* footer */
+.site-footer{background:#0f1428;color:#9fabc9;padding:3.2rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.footer-brand p{max-width:28em;line-height:1.8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.4rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#7b87a6;
+}
+
+/* toast / modal / top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12172b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,17,34,.55);backdrop-filter:blur(4px);
+  display:none;place-items:center;padding:1.2rem;z-index:400;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;box-shadow:var(--shadow-lg);
+  max-height:88vh;overflow:auto;
+}
+.modal h3{margin:.1rem 0 .6rem;font-size:1.2rem}
+.modal p{color:#57627e;font-size:.92rem;margin:0 0 1rem}
+.modal .close{margin-top:.6rem;width:100%;padding:.7rem;border-radius:12px;border:1px solid var(--line);background:#f6f8fd;color:var(--ink)}
+.modal-field{display:grid;gap:.6rem;margin-bottom:1rem}
+.modal-field input,.modal-field textarea{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:11px;font:inherit;font-size:.9rem;color:var(--ink);
+}
+.modal-field textarea{min-height:90px;resize:vertical}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(47,107,255,.4);
+  opacity:0;pointer-events:none;transition:.25s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* ============ responsive ============ */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.6rem 0}
+  .hero-visual{order:-1}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .exp-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:72px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.25rem 1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.8rem .6rem;border-bottom:1px solid #f0f3fb}
+  .nav-toggle{display:flex}
+  .header-cta{display:none}
+  .site-header{position:sticky}
+  section{padding:3rem 0}
+  .cards{grid-template-columns:1fr}
+  .exp-grid{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+  .news-date{display:inline-flex;gap:.4rem;align-items:baseline;justify-content:center}
+  .hero-stats{gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box input{width:100%}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .cta-band{padding:2rem 1.3rem}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.6rem}
+  .hero-float{left:.5rem;bottom:.8rem;font-size:.78rem;padding:.6rem .8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo" aria-label="亮剑晨光影院">
+      <span class="logo-mark" aria-hidden="true">影</span>
+      <span>亮剑晨光<span>影院</span></span>
+    </div>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#about" class="active">品牌理念</a>
+      <a href="#halls">影厅空间</a>
+      <a href="#plans">主题企划</a>
+      <a href="#news">光影资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">到店预约</a>
+    </nav>
+    <button class="header-cta" type="button" data-modal-open="booking">预约观影</button>
+    <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="展开导航菜单">☰</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">✦ 亮剑晨光影院 · 城市光影会客厅</span>
+        <h1 id="heroTitle">在<em>亮剑晨光影院</em>，把一场电影过成一段记忆</h1>
+        <p>亮剑晨光影院以沉浸式声画系统、独立私人影厅与主题观影空间为核心，为城市观众提供从选片、包场到会员权益的一站式观影服务。每一次入场，都是一次为耳朵、眼睛与心情同时调音的过程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plans">查看本月主题企划</a>
+          <a class="btn btn-ghost" href="#halls">浏览影厅空间</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>主题影厅</span></div>
+          <div><strong>4K</strong><span>激光放映系统</span></div>
+          <div><strong>7.1</strong><span>环绕声场配置</span></div>
+          <div><strong>98%</strong><span>会员续订满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="亮剑晨光影院内部放映厅，弧形幕布与环绕音响营造沉浸式观影环境" width="900" height="600" loading="eager">
+        <div class="hero-float">
+          <span class="dot" aria-hidden="true"></span>
+          <div><b>今晚 20:40 场次</b>《云端回声》余位 6</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Story</span>
+        <h2 id="aboutTitle">亮剑晨光影院：把“看电影”做成一种生活方式</h2>
+        <p>从第一束光落在银幕上，到最后一个音符散场，我们相信影院的价值不止于播放。亮剑晨光影院用空间、设备与服务的三层打磨，让每一次观影都值得被记住。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>光影，是城市的第二呼吸</h3>
+          <p>亮剑晨光影院诞生于一群对银幕有执念的放映技术爱好者。他们希望把影院从“过道式消费场景”变成“可停留的光影空间”：座椅间距更宽、走道更安静、音画经过逐厅校准，连入场前的灯光都会随片单色彩变化，让观众在大幕拉起之前就已进入状态。</p>
+          <p>我们坚持“一厅一调校”。每一个影厅在开业前都会进行画面均匀度、色温、响度与低频下潜的逐项测量，确保同一部影片在不同厅里的质感保持稳定，也让情侣、家庭与影迷群体都能找到适合自己的观影区域。</p>
+          <h3>比银幕更宽的，是服务半径</h3>
+          <p>亮剑晨光影院提供包场、主题观影、定制片单、企业团建与生日惊喜等多元服务。会员可提前预约热门场次、跨厅换座、领取月度观影券，并参与影迷会组织的映后交流。我们希望每一位走进亮剑晨光影院的观众，都能把这里当作城市里的一处固定坐标。</p>
+          <ul class="ticks">
+            <li>逐厅声画校准，画面亮度与响度达标可查</li>
+            <li>独立私人影厅，支持小规模包场与定制片单</li>
+            <li>主题观影空间，随档期更新视觉氛围布置</li>
+            <li>会员服务分层清晰，观影记录可追溯、可兑换</li>
+          </ul>
+        </div>
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="亮剑晨光影院私人影厅的阶梯座椅与暖色氛围灯" width="800" height="600" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HALLS -->
+  <section id="halls" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Our Spaces</span>
+        <h2 id="hallsTitle">影厅空间：每一种座位，都对应一种观影心情</h2>
+        <p>亮剑晨光影院把影厅分为四种类型，从双人私享到家庭宽座，按场景而不是按排号去分配座位，让观众选厅时更直观。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="hallChips" role="tablist" aria-label="影厅类型筛选">
+          <button class="chip active" type="button" data-filter="all">全部影厅</button>
+          <button class="chip" type="button" data-filter="private">私人影厅</button>
+          <button class="chip" type="button" data-filter="family">家庭宽座</button>
+          <button class="chip" type="button" data-filter="theme">主题空间</button>
+        </div>
+        <div class="search-box">
+          <label for="hallSearch" style="position:absolute;left:-9999px">搜索影厅</label>
+          <input id="hallSearch" type="search" placeholder="搜索影厅或片型，如 情侣 / 悬疑">
+          <button type="button" id="hallSearchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="cards" id="hallCards">
+        <article class="card" data-cat="private" data-keywords="私人影厅 情侣 双人 小厅 沉浸">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=700&q=70" alt="亮剑晨光影院双人私人影厅，宽体沙发与可调节扶手" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="tags"><span class="tag">私人影厅</span><span class="tag">双人</span></div>
+            <h3>晨光·双人私享厅</h3>
+            <p>24 座双人沙发位，扶手可调，间距比常规影厅宽出约三成。适合伴侣看片、纪念日惊喜与小型聚会，片单支持提前点映。厅内灯光随片头渐变，散场时采用暖光缓亮，避免突兀。</p>
+            <div class="card-foot">
+              <span class="meta">容纳 24 人 · 支持点映</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false">♡ <span class="num">128</span></button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="private" data-keywords="私人影厅 包场 小型 私密">
+          <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=700&q=70" alt="亮剑晨光影院小型包场厅，独立入口与柔和壁灯" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="tags"><span class="tag">私人影厅</span><span class="tag">包场</span></div>
+            <h3>静水·小型包场厅</h3>
+            <p>36 座独立入口设计，适合朋友聚会、企业观影会与小规模首映讨论。厅外设有等候区，可在开场前进行简短的分享与交流。设备支持蓝光与流媒体双通道播放，兼容性更好。</p>
+            <div class="card-foot">
+              <span class="meta">容纳 36 人 · 独立入口</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false">♡ <span class="num">96</span></button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="family" data-keywords="家庭宽座 亲子 儿童 动画">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="亮剑晨光影院家庭宽座区，座椅间预留通道与踏步灯" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="tags"><span class="tag">家庭宽座</span><span class="tag">亲子</span></div>
+            <h3>暖橙·家庭宽座厅</h3>
+            <p>亲子友好座位排布，座椅间预留通道与低亮度踏步灯，方便中途进出。动画与合家欢片型优先排片，音量为家庭场次单独做过柔化处理，让孩子不觉得吵、家长更安心。</p>
+            <div class="card-foot">
+              <span class="meta">容纳 88 人 · 亲子优先</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false">♡ <span class="num">212</span></button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="theme" data-keywords="主题空间 悬疑 氛围 视觉">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="亮剑晨光影院主题影厅，深蓝灯光与银幕侧向洗墙效果" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="tags"><span class="tag">主题空间</span><span class="tag">悬疑</span></div>
+            <h3>夜航·悬疑主题厅</h3>
+            <p>以深蓝洗墙与侧向轮廓光营造情绪，适合悬疑、犯罪与科幻类型。厅内低频经过加强处理，高潮段落的空间感更明显；座位采用错层排布，视线遮挡更少。</p>
+            <div class="card-foot">
+              <span class="meta">容纳 64 人 · 错层视角</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false">♡ <span class="num">174</span></button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="theme" data-keywords="主题空间 复古 胶片 文艺">
+          <img src="https://images.unsplash.com/photo-1596727147705-61a532a659bd?auto=format&fit=crop&w=700&q=70" alt="亮剑晨光影院复古胶片主题厅，暖黄灯箱与旧式放映机装饰" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="tags"><span class="tag">主题空间</span><span class="tag">复古</span></div>
+            <h3>胶片·复古主题厅</h3>
+            <p>墙面陈列旧式放映机与胶片盒，座椅采用低饱和暖色，适合文艺片、经典修复片与纪录片专场。厅内不定期安排映后导读，把观影延伸为一次小型的影迷对话。</p>
+            <div class="card-foot">
+              <span class="meta">容纳 52 人 · 映后导读</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false">♡ <span class="num">143</span></button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="family" data-keywords="家庭宽座 无障碍 便捷 家庭">
+          <img src="https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?auto=format&fit=crop&w=700&q=70" alt="亮剑晨光影院无障碍观影区，平缓坡道与宽阔座椅" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="tags"><span class="tag">家庭宽座</span><span class="tag">无障碍</span></div>
+            <h3>晨曦·便捷观影厅</h3>
+            <p>入口平缓坡道、无障碍座位与陪护位齐全，前台可协助取票与引导入场。适合长辈同行与行动不便的观众，通道宽度经过实测，轮椅进出更从容。</p>
+            <div class="card-foot">
+              <span class="meta">容纳 42 人 · 无障碍达</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false">♡ <span class="num">67</span></button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="hallEmpty">没有找到匹配的影厅，试试“私人”“家庭”或“悬疑”等关键词。</p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="alt" aria-labelledby="expTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Experience</span>
+        <h2 id="expTitle">亮剑晨光影院的服务标准：看得清、听得真、坐得住</h2>
+        <p>我们把观影体验拆成四个可被检验的环节，也把每一个环节都做成看得见的服务承诺。</p>
+      </div>
+      <div class="exp-grid">
+        <div class="exp"><span class="num">01</span><h3>逐厅校准</h3><p>每个影厅每周记录亮度与响度数据，画面均匀度、色温与声道平衡均可追溯，避免“同一部片子在不同厅观感不同”。</p></div>
+        <div class="exp"><span class="num">02</span><h3>安静动线</h3><p>走道铺设静音地胶，入场与散场采用分区放行，减少走动干扰；重点场次安排专人在厅门引导，保证观影秩序。</p></div>
+        <div class="exp"><span class="num">03</span><h3>片单共创</h3><p>会员可通过线上渠道提交想看清单，得票靠前的影片将进入下月点映排片，让亮剑晨光影院的荧幕不只属于院线新片。</p></div>
+        <div class="exp"><span class="num">04</span><h3>散场延续</h3><p>散场后设有影迷留言区与片单推荐墙，观众可扫码留下观后感，优质留言会在下一期主题企划中被引用展示。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section id="plans" aria-labelledby="plansTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Monthly Program</span>
+        <h2 id="plansTitle">本月主题企划：亮剑晨光影院的三场特别放映</h2>
+        <p>围绕“声音、城市与时间”三个线索，亮剑晨光影院在十二月推出主题放映单元，配合映后交流与限定伴手礼。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=700&q=70" alt="亮剑晨光影院声音主题放映现场，观众在暗光中聆听片前讲解" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="tags"><span class="tag">主题单元</span><span class="tag">声音</span></div>
+            <h3>听见银幕：声音设计专场</h3>
+            <p>以声音设计为线索串联四部影片，片前邀请录音师进行十分钟短讲，讲解环境声、拟音与混音如何改变观众的情绪判断。使用晨光双人私享厅放映，座位有限、需提前预约。</p>
+            <div class="card-foot">
+              <span class="meta">12 月 12 日 · 20:00</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false">♡ <span class="num">88</span></button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70" alt="亮剑晨光影院城市主题放映，阶梯看台与银幕远景" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="tags"><span class="tag">主题单元</span><span class="tag">城市</span></div>
+            <h3>城市切片：城市影像夜</h3>
+            <p>选取以街道、港口与夜班为题材的纪录片与剧情片各一部，映后由影迷会主持半小时自由讨论。现场提供城市主题明信片，观众可在留言墙写下自己与城市的一段记忆。</p>
+            <div class="card-foot">
+              <span class="meta">12 月 19 日 · 19:30</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false">♡ <span class="num">74</span></button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="亮剑晨光影院跨年放映布置，暖灯与长条计数板" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="tags"><span class="tag">主题单元</span><span class="tag">跨年</span></div>
+            <h3>时间之后：跨年连映夜</h3>
+            <p>跨年夜连映两部关于时间与记忆的长片，间隔提供热饮与点心。零点前十分钟暂停放映，全场共同倒数，随后以一部短片收尾。家庭宽座厅与悬疑主题厅同步开放。</p>
+            <div class="card-foot">
+              <span class="meta">12 月 31 日 · 21:00</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false">♡ <span class="num">156</span></button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="newsTitle">光影资讯：亮剑晨光影院近期动态</h2>
+        <p>排片调整、设备升级与会员权益更新，都会在这里第一时间公布。点击“展开全文”可查看完整说明。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <div class="news-date"><b>03</b><span>12月</span></div>
+          <div>
+            <h3>激光放映系统完成年度校准，画面亮度均匀度提升</h3>
+            <p>亮剑晨光影院本年度设备校准已完成，12 个影厅的亮度与色温数据同步更新至服务台公示牌。</p>
+            <div class="detail" id="d1">本轮校准覆盖全部放映机光源模块、镜头清洁与银幕反射率检测。校准确认后，画面四角照度与中心照度比值保持在稳定区间，暗部细节表现较此前更清晰。观众可在开场前向工作人员索取当厅的校准记录摘要。</div>
+            <a class="more" href="#news" data-detail="d1">展开全文</a>
+          </div>
+        </article>
+        <article class="news">
+          <div class="news-date"><b>28</b><span>11月</span></div>
+          <div>
+            <h3>会员权益更新：新增跨厅换座与月度点映券</h3>
+            <p>会员体系调整后，亮剑晨光影院会员可在开场前四十分钟内申请一次同价位跨厅换座。</p>
+            <div class="detail" id="d2">每月发放的点映券可用于主题企划场次，需在线上预约时选择使用。若因场次取消导致券未核销，系统会自动延期至次月。会员观影记录按季度汇总，可用于兑换周边与优先预约权益。</div>
+            <a class="more" href="#news" data-detail="d2">展开全文</a>
+          </div>
+        </article>
+        <article class="news">
+          <div class="news-date"><b>15</b><span>11月</span></div>
+          <div>
+            <h3>影迷会启动片单共创计划，征集下月点映候选片</h3>
+            <p>亮剑晨光影院影迷会开放片单提交通道，观众可推荐冷门佳作与修复经典。</p>
+            <div class="detail" id="d3">提交通道开放至本月末，每位会员可推荐两部影片并附一句推荐理由。票选结果将在下月初公布，入选影片将进入私人影厅点映档期。获选推荐的观众可优先预约其中一场，并收到纪念票根。</div>
+            <a class="more" href="#news" data-detail="d3">展开全文</a>
+          </div>
+        </article>
+        <article class="news">
+          <div class="news-date"><b>02</b><span>11月</span></div>
+          <div>
+            <h3>家庭宽座厅软垫更换完毕，儿童踏步灯亮度重新设定</h3>
+            <p>暖橙·家庭宽座厅完成座椅软垫更换与踏步灯亮度调整，亲子场次的观感更柔和。</p>
+            <div class="detail" id="d4">此次更换选用支撑性更好的高回弹软垫，适合长时间观影。踏步灯亮度经过夜间实测后下调，既保证通行安全，又避免在暗场中形成干扰。家长可在取票时申请儿童增高坐垫。</div>
+            <a class="more" href="#news" data-detail="d4">展开全文</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题：关于亮剑晨光影院的预约与观影</h2>
+        <p>整理了观众最常问到的六个问题，如果仍有疑问，可在页面底部提交预约信息，我们会尽快联系确认。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">亮剑晨光影院是否需要提前预约包场？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">包场需至少提前三天预约。小型包场厅与双人私享厅均可按小时计费，节假日与主题企划场次建议提前一周确认，以便完成个性化片单与灯光布景的配置。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员点映券可以叠加使用吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">同一场次仅可使用一张点映券。若预约人数较多，可将点映券用于本人座位，同行者按常规价格购票。未使用的券可在有效期内延后使用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">儿童需要购票吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">家庭宽座厅对身高不足一米二的儿童提供免费陪坐名额，但需与成人同座。其他影厅按座位数计费，建议家长在预约时备注儿童人数，便于我们安排合适排次。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影迷会映后交流需要额外报名吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">主题企划场次的映后交流包含在票内，人数达到厅内座位上限后会停止入场。建议在预约时勾选“参加映后”，以便我们预留厅内停留时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以携带外带饮品与零食吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">私人影厅与主题空间允许携带外带食品，但请避免气味浓烈与噪声大的品类。散场时请将包装带至厅外分类投放，保持影厅清洁。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何申请跨厅换座？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">会员可在开场前四十分钟通过前台申请一次同价位跨厅换座，需目标场次有余位。换座成功后观影记录会同步更新，若新场次时间冲突可现场撤回申请。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section id="contact" class="alt" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把下一次观影，交给亮剑晨光影院</h2>
+          <p>留下联系方式与想看的片型，我们会为你匹配当前最合适的影厅与场次，并优先保留会员点映券。营业时间 10:00–次日 01:00，跨年与节假日另行调整。</p>
+        </div>
+        <form class="cta-form" id="bookingForm" novalidate>
+          <label for="phone" style="position:absolute;left:-9999px">手机号</label>
+          <input id="phone" name="phone" type="tel" placeholder="输入手机号，接收场次确认" autocomplete="tel">
+          <button type="submit">提交预约</button>
+          <span class="form-msg" id="formMsg" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>亮剑晨光影院</h4>
+        <p>亮剑晨光影院致力于把观影做成值得反复回味的生活方式，以逐厅校准的声画系统、独立私人影厅与主题观影空间，服务城市里的每一位观众。</p>
+      </div>
+      <div>
+        <h4>影厅与空间</h4>
+        <ul>
+          <li><a href="#halls">双人私享厅</a></li>
+          <li><a href="#halls">小型包场厅</a></li>
+          <li><a href="#halls">家庭宽座厅</a></li>
+          <li><a href="#halls">悬疑主题厅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影服务</h4>
+        <ul>
+          <li><a href="#plans">本月主题企划</a></li>
+          <li><a href="#news">光影资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约观影</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>到店信息</h4>
+        <ul>
+          <li>营业时间 10:00–次日 01:00</li>
+          <li>地址：滨河路 128 号光影中心 3 层</li>
+          <li>服务热线：400-186-2060</li>
+          <li><a href="#contact">团体包场咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 亮剑晨光影院 版权所有</span>
+      <span>沉浸式观影 · 私人影厅 · 主题观影空间</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="bookingModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+    <h3 id="bookingTitle">预约亮剑晨光影院</h3>
+    <p>请填写以下信息，我们会通过电话确认影厅类型、场次与人数。团体包场请在备注中说明人数与片型偏好。</p>
+    <form id="modalForm" novalidate>
+      <div class="modal-field">
+        <label for="mName" style="position:absolute;left:-9999px">称呼</label>
+        <input id="mName" type="text" placeholder="您的称呼" autocomplete="name">
+        <label for="mPhone" style="position:absolute;left:-9999px">手机号</label>
+        <input id="mPhone" type="tel" placeholder="手机号" autocomplete="tel">
+        <label for="mNote" style="position:absolute;left:-9999px">备注</label>
+        <textarea id="mNote" placeholder="人数、期望日期、片型或特殊需求"></textarea>
+      </div>
+      <button class="header-cta" type="submit" style="width:100%;padding:.8rem">提交预约信息</button>
+    </form>
+    <button class="close" type="button" data-modal-close>关闭</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"亮剑晨光影院",
+  "description":"亮剑晨光影院提供沉浸式观影体验，含私人影厅、主题观影空间、家庭宽座厅与会员服务。",
+  "url":"https://www.liangjianchenguang-cinema.example/",
+  "telephone":"400-186-2060",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"滨河路128号光影中心3层",
+    "addressCountry":"CN"
+  },
+  "openingHours":"Mo-Su 10:00-01:00",
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.8",
+    "reviewCount":"1264"
+  },
+  "makesOffer":[
+    {"@type":"Offer","name":"双人私享厅观影"},
+    {"@type":"Offer","name":"小型包场厅包场"},
+    {"@type":"Offer","name":"家庭宽座亲子场"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(s,i){
+      if(s && s.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 影厅筛选 + 搜索 ---------- */
+  var hallChips = document.getElementById('hallChips');
+  var hallCards = Array.prototype.slice.call(document.querySelectorAll('#hallCards .card'));
+  var hallEmpty = document.getElementById('hallEmpty');
+  var searchInput = document.getElementById('hallSearch');
+  var searchBtn = document.getElementById('hallSearchBtn');
+  var currentFilter = 'all';
+
+  function applyHallFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    hallCards.forEach(function(card){
+      var catOK = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = ((card.dataset.keywords||'') + ' ' + card.textContent).toLowerCase();
+      var qOK = q === '' || text.indexOf(q) !== -1;
+      var show = catOK && qOK;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    hallEmpty.classList.toggle('show', shown === 0);
+  }
+  hallChips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.slice.call(hallChips.querySelectorAll('.chip')).forEach(function(c){
+      c.classList.toggle('active', c === btn);
+      c.setAttribute('aria-selected', c === btn ? 'true' : 'false');
+    });
+    currentFilter = btn.dataset.filter;
+    applyHallFilter();
+  });
+  searchBtn.addEventListener('click', function(){
+    applyHallFilter();
+    var q = (searchInput.value || '').trim();
+    showToast(q ? '已按“' + q + '”筛选影厅' : '已显示全部影厅');
+  });
+  searchInput.addEventListener('input', applyHallFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyHallFilter(); }
+  });
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(numEl.textContent, 10);
+      var on = likeBtn.classList.toggle('on');
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? base + 1 : base - 1;
+      likeBtn.firstChild.nodeValue = on ? '♥ ' : '♡ ';
+      showToast(on ? '已标记为想看' : '已取消想看标记');
+      return;
+    }
+    var favBtn = e.target.closest('.act.fav');
+    if(favBtn){
+      var favOn = favBtn.classList.toggle('on');
+      favBtn.setAttribute('aria-pressed', favOn ? 'true' : 'false');
+      favBtn.textContent = favOn ? '★ 已收藏' : '☆ 收藏';
+      showToast(favOn ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+    var moreBtn = e.target.closest('.more');
+    if(moreBtn){
+      e.preventDefault();
+      var detail = document.getElementById(moreBtn.dataset.detail);
+      if(detail){
+        var open = detail.classList.toggle('open');
+        moreBtn.textContent = open ? '收起全文' : '展开全文';
+      }
+      return;
+    }
+    var fq = e.target.closest('.faq-q');
+    if(fq){
+      var item = fq.parentElement;
+      var isOpen = item.classList.toggle('open');
+      fq.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      return;
+    }
+    var openTrigger = e.target.closest('[data-modal-open]');
+    if(openTrigger){
+      openModal(bookingModal);
+      return;
+    }
+    if(e.target.closest('[data-modal-close]') || e.target === bookingModal){
+      closeModal(bookingModal);
+    }
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var bookingModal = document.getElementById('bookingModal');
+  function openModal(m){
+    m.classList.add('open');
+    m.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+    var first = m.querySelector('input');
+    if(first) first.focus();
+  }
+  function closeModal(m){
+    m.classList.remove('open');
+    m.setAttribute('aria-hidden','true');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && bookingModal.classList.contains('open')) closeModal(bookingModal);
+  });
+
+  /* ---------- 预约表单 ---------- */
+  var phoneInput = document.getElementById('phone');
+  var formMsg = document.getElementById('formMsg');
+  document.getElementById('bookingForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (phoneInput.value || '').replace(/\s/g,'');
+    if(!/^1[3-9]\d{9}$/.test(v)){
+      formMsg.textContent = '请输入正确的 11 位手机号码。';
+      formMsg.style.color = '#ffb547';
+      phoneInput.focus();
+      return;
+    }
+    formMsg.textContent = '预约已提交，亮剑晨光影院将在一小时内与您确认场次。';
+    formMsg.style.color = '#7ff0b0';
+    phoneInput.value = '';
+    showToast('预约信息已提交');
+  });
+
+  var modalForm = document.getElementById('modalForm');
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('mName').value.trim();
+    var phone = document.getElementById('mPhone').value.trim();
+    if(!name){ showToast('请填写您的称呼'); return; }
+    if(!/^1[3-9]\d{9}$/.test(phone.replace(/\s/g,''))){ showToast('请输入正确的手机号码'); return; }
+    closeModal(bookingModal);
+    modalForm.reset();
+    showToast('预约已提交，我们会尽快与您联系');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
